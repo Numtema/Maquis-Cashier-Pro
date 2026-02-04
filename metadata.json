@@ -1,0 +1,7 @@
+{
+  "name": "Maquis Cashier Pro",
+  "description": "Une application de gestion de vente de boissons ultra-visuelle et simplifiée pour les maquis, bars et petits restaurants.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
